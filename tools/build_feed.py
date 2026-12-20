@@ -11,6 +11,7 @@ SHOW = {
     "title": "ПроменадГо: истории в дорогу",
     "author": "ПроменадГо",
     "site": "https://promenadego.com",
+    "email": "anbbmm0@gmail.com",  # Aleks 20.12: для подтверждения в Spotify, публично
     "summary": ("Истории, которые случились на самом деле, на тех дорогах, по которым вы едете. "
                 "Каждая написана для своей трассы: места по пути появляются в рассказе. "
                 "В подкасте бесплатное начало каждой истории, полная версия на promenadego.com, "
@@ -50,6 +51,7 @@ def main():
   <language>ru</language>
   <description>{escape(SHOW["summary"])}</description>
   <itunes:author>{escape(SHOW["author"])}</itunes:author>
+  <itunes:owner><itunes:name>{escape(SHOW["author"])}</itunes:name><itunes:email>{SHOW["email"]}</itunes:email></itunes:owner>
   <itunes:image href="{BASE}cover.jpg"/>
   <itunes:category text="History"/>
   <itunes:category text="Society &amp; Culture"/>
