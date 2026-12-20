@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>ПроменадГо: истории в дорогу</title>
+  <link>https://promenadego.com</link>
+  <atom:link href="https://promenadgo.github.io/promenadego-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>ru</language>
+  <description>Истории, которые случились на самом деле, на тех дорогах, по которым вы едете. Каждая написана для своей трассы: места по пути появляются в рассказе. В подкасте бесплатное начало каждой истории, полная версия на promenadego.com, её можно скачать и слушать в дороге без интернета. Голос рассказчика синтезирован, тексты подготовлены с помощью ИИ и отредактированы автором. Факты проверены по источникам.</description>
+  <itunes:author>ПроменадГо</itunes:author>
+  <itunes:image href="https://promenadgo.github.io/promenadego-podcast/cover.jpg"/>
+  <itunes:category text="History"/>
+  <itunes:category text="Society &amp; Culture"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Безымянный: начало</title>
+    <guid isPermaLink="false">bezymyanny-nachalo</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0500</pubDate>
+    <link>https://promenadego.com/s/bezymyanny?src=podcast</link>
+    <description>Крепость Корела в Приозерске, зима 1775 года. Сюда привезли пятерых: двух женщин и троих детей. Им запретили называть свою фамилию, а фамилия была Пугачёвы. Начало истории для дороги Петербург — Приозерск, полная версия идёт 24 минуты.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/bezymyanny?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/bezymyanny-nachalo.mp3" length="4840507" type="audio/mpeg"/>
+    <itunes:duration>302</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
