@@ -27,6 +27,7 @@ def duration(path):
 
 def item(e):
     d = duration(e["file"]); size = os.path.getsize(e["file"])
+    img = f'\n    <itunes:image href="{BASE}{escape(e["image"])}"/>' if e.get("image") else ""
     desc = f'{e["text"]}\n\n{AI}\nПолная версия: {e["story_url"]}?src=podcast'
     return f"""  <item>
     <title>{escape(e["title"])}</title>
@@ -36,7 +37,7 @@ def item(e):
     <description>{escape(desc)}</description>
     <enclosure url="{BASE}{escape(e["file"])}" length="{size}" type="audio/mpeg"/>
     <itunes:duration>{d}</itunes:duration>
-    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:episodeType>full</itunes:episodeType>{img}
     <itunes:explicit>false</itunes:explicit>
   </item>"""
 
