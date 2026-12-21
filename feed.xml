@@ -22,9 +22,10 @@
 
 Голос рассказчика синтезирован.
 Полная версия: https://promenadego.com/s/bezymyanny?src=podcast</description>
-    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/bezymyanny-nachalo.mp3" length="4840507" type="audio/mpeg"/>
-    <itunes:duration>302</itunes:duration>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/bezymyanny-nachalo-v2.mp3" length="5041340" type="audio/mpeg"/>
+    <itunes:duration>314</itunes:duration>
     <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/bezymyanny.jpg"/>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
