@@ -3,9 +3,171 @@
     "id": "bezymyanny-nachalo",
     "title": "Безымянный: начало",
     "date": "2026-12-21T09:00:00+05:00",
-    "file": "audio/bezymyanny-nachalo-v2.mp3",
+    "file": "audio/bezymyanny-nachalo-v3.mp3",
     "story_url": "https://promenadego.com/s/bezymyanny",
-    "text": "Крепость Корела в Приозерске, зима 1775 года. Сюда привезли пятерых: двух женщин и троих детей. Им запретили называть свою фамилию, а фамилия была Пугачёвы. Начало истории для дороги Петербург — Приозерск, полная версия идёт 24 минуты.",
+    "text": "1775 год. Жену и детей Пугачёва без суда и вины везут в крепость на краю империи. Им запрещено называть свою фамилию. Начало истории для дороги Петербург ↔ Приозерск, полная версия идёт 26 минут.",
     "image": "covers/bezymyanny.jpg"
+  },
+  {
+    "id": "ekibastuz-nachalo",
+    "title": "Экибастуз, 1950: начало",
+    "date": "2026-12-25T20:01:00+05:00",
+    "file": "audio/ekibastuz-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/ekibastuz",
+    "text": "1950 год. Посреди казахской степи заключённые строят город, и один из них запоминает свой лагерный день до минуты. Начало истории для дороги Астана → Павлодар, полная версия идёт 42 минуты.",
+    "image": "covers/ekibastuz.jpg"
+  },
+  {
+    "id": "elka-blokada-nachalo",
+    "title": "Ёлка в блокаду: начало",
+    "date": "2026-12-25T20:02:00+05:00",
+    "file": "audio/elka-blokada-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/elka-blokada",
+    "text": "Зима 1941 года. В голодном Ленинграде детям устраивают новогодние ёлки, а мандарины к ним везут через замёрзшую Ладогу под обстрелом. Начало истории для дороги Петербург → Всеволожск → Осиновец → Кокорево (Дорога жизни), полная версия идёт 58 минут.",
+    "image": "covers/elka-blokada.jpg"
+  },
+  {
+    "id": "elku-otmenili-nachalo",
+    "title": "Ёлку отменили: начало",
+    "date": "2026-12-25T20:03:00+05:00",
+    "file": "audio/elku-otmenili-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/elku-otmenili",
+    "text": "Шесть зим ёлку в Москве ставили тайком, за чёрной бумагой, а потом её вернули одним письмом в газете. Начало истории для дороги Москва → Видное → Домодедово → Ступино → Кашира (М-4), полная версия идёт 56 минут.",
+    "image": "covers/elku-otmenili.jpg"
+  },
+  {
+    "id": "evakuatsiya-nachalo",
+    "title": "Новый год в эвакуации: начало",
+    "date": "2026-12-25T20:04:00+05:00",
+    "file": "audio/evakuatsiya-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/evakuatsiya",
+    "text": "Зимой сорок первого на Урал привезли Эрмитаж. Что лежало в ящике, который несли мальчишки, станет ясно в самом конце. Начало истории для дороги Екатеринбург → Челябинск, полная версия идёт 64 минуты.",
+    "image": "covers/evakuatsiya.jpg"
+  },
+  {
+    "id": "klin-igrushki-nachalo",
+    "title": "Стеклянный звон: начало",
+    "date": "2026-12-25T20:05:00+05:00",
+    "file": "audio/klin-igrushki-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/klin-igrushki",
+    "text": "Под Клином Чайковский пишет «Щелкунчика» и прячет от соперников посылку из Парижа, а в клинских мастерских выдувают ёлочные шары. Начало истории для дороги Москва → Клин, полная версия идёт 57 минут.",
+    "image": "covers/klin-igrushki.jpg"
+  },
+  {
+    "id": "kolchak-novyy-god-nachalo",
+    "title": "Новый год адмирала: начало",
+    "date": "2026-12-25T20:06:00+05:00",
+    "file": "audio/kolchak-novyy-god-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/kolchak-novyy-god",
+    "text": "Зима 1920 года. Поезд адмирала Колчака стоит на сибирской станции, и Новый год ему придётся встречать дважды. Начало истории для дороги Иркутск → Листвянка, полная версия идёт 54 минуты.",
+    "image": "covers/kolchak-novyy-god.jpg"
+  },
+  {
+    "id": "lebed-na-elke-nachalo",
+    "title": "Лебедь на ёлке: начало",
+    "date": "2026-12-25T20:07:00+05:00",
+    "file": "audio/lebed-na-elke-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/lebed-na-elke",
+    "text": "Зима 1942-го. Киностудии в эвакуации в Алма-Ате, ёлочных игрушек нет, и для детей их делают сами режиссёры. А Эйзенштейн выходит к детям умирающим лебедем. Начало истории для дороги Алматы → Каскелен → Узынагаш → Жамбыл, полная версия идёт 52 минуты.",
+    "image": "covers/lebed-na-elke.jpg"
+  },
+  {
+    "id": "mandariny-nachalo",
+    "title": "Мандарины из Абхазии: начало",
+    "date": "2026-12-25T20:08:00+05:00",
+    "file": "audio/mandariny-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/mandariny",
+    "text": "Как абхазский мандарин стал запахом советского Нового года: купец, которого, по легенде, выслали из Москвы за бал, принц с курортом в Гаграх, японский сорт, переживший снег, и посылки в фанерных ящиках. Начало истории для дороги Псоу → Пицунда, полная версия идёт 52 минуты.",
+    "image": "covers/mandariny.jpg"
+  },
+  {
+    "id": "medeu-led-pod-plotinoy-nachalo",
+    "title": "Лёд под плотиной: начало",
+    "date": "2026-12-25T20:09:00+05:00",
+    "file": "audio/medeu-led-pod-plotinoy-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/medeu-led-pod-plotinoy",
+    "text": "Декабрь 1972 года: за три дня до Нового года в горах над Алма-Атой открывают каток Медеу. Через полгода на стену над ним сорвётся сель. Начало истории для дороги Алматы → Медеу → Шымбулак, полная версия идёт 49 минут.",
+    "image": "covers/medeu-led-pod-plotinoy.jpg"
+  },
+  {
+    "id": "osvald-minsk-nachalo",
+    "title": "Алик. Американец в Минске: начало",
+    "date": "2026-12-25T20:10:00+05:00",
+    "file": "audio/osvald-minsk-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/osvald-minsk",
+    "text": "1960 год. Американец, который через три года окажется в Далласе, приезжает жить в Минск, работает на радиозаводе и встречает здесь два Новых года. Начало истории для дороги Минск → Несвиж, полная версия идёт 65 минут.",
+    "image": "covers/osvald-minsk.jpg"
+  },
+  {
+    "id": "pervaya-elka-nachalo",
+    "title": "Первая ёлка Петербурга: начало",
+    "date": "2026-12-25T20:11:00+05:00",
+    "file": "audio/pervaya-elka-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/pervaya-elka",
+    "text": "Как ёлка, прибитая веткой к воротам при Петре, через полтора столетия встала в каждом петербургском доме и почему в петергофском доме императрицы её так и не ставили. Начало истории для дороги Нарвские ворота → проспект Стачек → Стрельна → Петергоф, полная версия идёт 67 минут.",
+    "image": "covers/pervaya-elka.jpg"
+  },
+  {
+    "id": "pyataya-snezhinka-nachalo",
+    "title": "Пятая снежинка: начало",
+    "date": "2026-12-25T20:12:00+05:00",
+    "file": "audio/pyataya-snezhinka-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/pyataya-snezhinka",
+    "text": "Зима 2014 года. Олимпиада в субтропиках, снег про запас под одеялами и пятое кольцо, которое не раскрылось. Начало истории для дороги Адлер → Красная Поляна, полная версия идёт 65 минут.",
+    "image": "covers/pyataya-snezhinka.jpg"
+  },
+  {
+    "id": "radishchev-nachalo",
+    "title": "Навстречу Радищеву: начало",
+    "date": "2026-12-25T20:13:00+05:00",
+    "file": "audio/radishchev-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/radishchev",
+    "text": "1833 год. Пушкин едет из Москвы в Петербург с запрещённой книгой Радищева и всю дорогу с ней спорит. Начало истории для дороги Москва → Петербург, полная версия идёт 15 минут.",
+    "image": "covers/radishchev.jpg"
+  },
+  {
+    "id": "shalyapin-svyatki-nachalo",
+    "title": "Песня, как птица: начало",
+    "date": "2026-12-25T20:14:00+05:00",
+    "file": "audio/shalyapin-svyatki-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/shalyapin-svyatki",
+    "text": "Казань 1880-х. Святки маленького Шаляпина: балаган, славление, первый театр и дорога в Арск, где театра не было. Начало истории для дороги Казань → Арск → Новый Кырлай, полная версия идёт 61 минуту.",
+    "image": "covers/shalyapin-svyatki.jpg"
+  },
+  {
+    "id": "snegurochka-nachalo",
+    "title": "Снегурочка из Щелыкова: начало",
+    "date": "2026-12-25T20:15:00+05:00",
+    "file": "audio/snegurochka-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/snegurochka",
+    "text": "Откуда у Деда Мороза внучка? Её придумал Островский в Щелыкове. Начало истории для дороги Кострома → Щелыково, полная версия идёт 54 минуты.",
+    "image": "covers/snegurochka.jpg"
+  },
+  {
+    "id": "sortavala-rozhdestvo-nachalo",
+    "title": "Рождество в Сортавале: начало",
+    "date": "2026-12-25T20:16:00+05:00",
+    "file": "audio/sortavala-rozhdestvo-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/sortavala-rozhdestvo",
+    "text": "Рождество в Сортавале приходило дважды, с разницей в тринадцать дней. Начало истории для дороги Петербург → Сортавала, полная версия идёт 65 минут.",
+    "image": "covers/sortavala-rozhdestvo.jpg"
+  },
+  {
+    "id": "tobolsk-rozhdestvo-nachalo",
+    "title": "Последнее Рождество в Тобольске: начало",
+    "date": "2026-12-25T20:17:00+05:00",
+    "file": "audio/tobolsk-rozhdestvo-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/tobolsk-rozhdestvo",
+    "text": "1917 год. Бывшая царская семья встречает под караулом в Тобольске своё последнее Рождество: ёлка в мишуре, подарки своими руками, горка во дворе. Начало истории для дороги Тюмень → Тобольск, полная версия идёт 70 минут.",
+    "image": "covers/tobolsk-rozhdestvo.jpg"
+  },
+  {
+    "id": "ustyug-nachalo",
+    "title": "Дорога к Деду Морозу: начало",
+    "date": "2026-12-25T20:18:00+05:00",
+    "file": "audio/ustyug-nachalo.mp3",
+    "story_url": "https://promenadego.com/s/ustyug",
+    "text": "Как сказочный старик без адреса получил в Великом Устюге дом, почту и день рождения. Начало истории для дороги Вологда → Великий Устюг, полная версия идёт 71 минуту.",
+    "image": "covers/ustyug.jpg"
   }
 ]

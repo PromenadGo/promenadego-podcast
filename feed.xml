@@ -14,16 +14,286 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>Дорога к Деду Морозу: начало</title>
+    <guid isPermaLink="false">ustyug-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:18:00 +0500</pubDate>
+    <link>https://promenadego.com/s/ustyug?src=podcast</link>
+    <description>Как сказочный старик без адреса получил в Великом Устюге дом, почту и день рождения. Начало истории для дороги Вологда → Великий Устюг, полная версия идёт 71 минуту.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/ustyug?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/ustyug-nachalo.mp3" length="5879571" type="audio/mpeg"/>
+    <itunes:duration>367</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/ustyug.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Последнее Рождество в Тобольске: начало</title>
+    <guid isPermaLink="false">tobolsk-rozhdestvo-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:17:00 +0500</pubDate>
+    <link>https://promenadego.com/s/tobolsk-rozhdestvo?src=podcast</link>
+    <description>1917 год. Бывшая царская семья встречает под караулом в Тобольске своё последнее Рождество: ёлка в мишуре, подарки своими руками, горка во дворе. Начало истории для дороги Тюмень → Тобольск, полная версия идёт 70 минут.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/tobolsk-rozhdestvo?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/tobolsk-rozhdestvo-nachalo.mp3" length="6858036" type="audio/mpeg"/>
+    <itunes:duration>428</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/tobolsk-rozhdestvo.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Рождество в Сортавале: начало</title>
+    <guid isPermaLink="false">sortavala-rozhdestvo-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:16:00 +0500</pubDate>
+    <link>https://promenadego.com/s/sortavala-rozhdestvo?src=podcast</link>
+    <description>Рождество в Сортавале приходило дважды, с разницей в тринадцать дней. Начало истории для дороги Петербург → Сортавала, полная версия идёт 65 минут.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/sortavala-rozhdestvo?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/sortavala-rozhdestvo-nachalo.mp3" length="6323028" type="audio/mpeg"/>
+    <itunes:duration>395</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/sortavala-rozhdestvo.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Снегурочка из Щелыкова: начало</title>
+    <guid isPermaLink="false">snegurochka-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:15:00 +0500</pubDate>
+    <link>https://promenadego.com/s/snegurochka?src=podcast</link>
+    <description>Откуда у Деда Мороза внучка? Её придумал Островский в Щелыкове. Начало истории для дороги Кострома → Щелыково, полная версия идёт 54 минуты.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/snegurochka?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/snegurochka-nachalo.mp3" length="7038576" type="audio/mpeg"/>
+    <itunes:duration>439</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/snegurochka.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Песня, как птица: начало</title>
+    <guid isPermaLink="false">shalyapin-svyatki-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:14:00 +0500</pubDate>
+    <link>https://promenadego.com/s/shalyapin-svyatki?src=podcast</link>
+    <description>Казань 1880-х. Святки маленького Шаляпина: балаган, славление, первый театр и дорога в Арск, где театра не было. Начало истории для дороги Казань → Арск → Новый Кырлай, полная версия идёт 61 минуту.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/shalyapin-svyatki?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/shalyapin-svyatki-nachalo.mp3" length="5953960" type="audio/mpeg"/>
+    <itunes:duration>372</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/shalyapin-svyatki.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Навстречу Радищеву: начало</title>
+    <guid isPermaLink="false">radishchev-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:13:00 +0500</pubDate>
+    <link>https://promenadego.com/s/radishchev?src=podcast</link>
+    <description>1833 год. Пушкин едет из Москвы в Петербург с запрещённой книгой Радищева и всю дорогу с ней спорит. Начало истории для дороги Москва → Петербург, полная версия идёт 15 минут.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/radishchev?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/radishchev-nachalo.mp3" length="6053021" type="audio/mpeg"/>
+    <itunes:duration>378</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/radishchev.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Пятая снежинка: начало</title>
+    <guid isPermaLink="false">pyataya-snezhinka-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:12:00 +0500</pubDate>
+    <link>https://promenadego.com/s/pyataya-snezhinka?src=podcast</link>
+    <description>Зима 2014 года. Олимпиада в субтропиках, снег про запас под одеялами и пятое кольцо, которое не раскрылось. Начало истории для дороги Адлер → Красная Поляна, полная версия идёт 65 минут.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/pyataya-snezhinka?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/pyataya-snezhinka-nachalo.mp3" length="6591762" type="audio/mpeg"/>
+    <itunes:duration>411</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/pyataya-snezhinka.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Первая ёлка Петербурга: начало</title>
+    <guid isPermaLink="false">pervaya-elka-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:11:00 +0500</pubDate>
+    <link>https://promenadego.com/s/pervaya-elka?src=podcast</link>
+    <description>Как ёлка, прибитая веткой к воротам при Петре, через полтора столетия встала в каждом петербургском доме и почему в петергофском доме императрицы её так и не ставили. Начало истории для дороги Нарвские ворота → проспект Стачек → Стрельна → Петергоф, полная версия идёт 67 минут.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/pervaya-elka?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/pervaya-elka-nachalo.mp3" length="6582165" type="audio/mpeg"/>
+    <itunes:duration>411</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/pervaya-elka.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Алик. Американец в Минске: начало</title>
+    <guid isPermaLink="false">osvald-minsk-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:10:00 +0500</pubDate>
+    <link>https://promenadego.com/s/osvald-minsk?src=podcast</link>
+    <description>1960 год. Американец, который через три года окажется в Далласе, приезжает жить в Минск, работает на радиозаводе и встречает здесь два Новых года. Начало истории для дороги Минск → Несвиж, полная версия идёт 65 минут.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/osvald-minsk?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/osvald-minsk-nachalo.mp3" length="7223738" type="audio/mpeg"/>
+    <itunes:duration>451</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/osvald-minsk.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Лёд под плотиной: начало</title>
+    <guid isPermaLink="false">medeu-led-pod-plotinoy-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:09:00 +0500</pubDate>
+    <link>https://promenadego.com/s/medeu-led-pod-plotinoy?src=podcast</link>
+    <description>Декабрь 1972 года: за три дня до Нового года в горах над Алма-Атой открывают каток Медеу. Через полгода на стену над ним сорвётся сель. Начало истории для дороги Алматы → Медеу → Шымбулак, полная версия идёт 49 минут.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/medeu-led-pod-plotinoy?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/medeu-led-pod-plotinoy-nachalo.mp3" length="6696674" type="audio/mpeg"/>
+    <itunes:duration>418</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/medeu-led-pod-plotinoy.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Мандарины из Абхазии: начало</title>
+    <guid isPermaLink="false">mandariny-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:08:00 +0500</pubDate>
+    <link>https://promenadego.com/s/mandariny?src=podcast</link>
+    <description>Как абхазский мандарин стал запахом советского Нового года: купец, которого, по легенде, выслали из Москвы за бал, принц с курортом в Гаграх, японский сорт, переживший снег, и посылки в фанерных ящиках. Начало истории для дороги Псоу → Пицунда, полная версия идёт 52 минуты.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/mandariny?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/mandariny-nachalo.mp3" length="9949240" type="audio/mpeg"/>
+    <itunes:duration>621</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/mandariny.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Лебедь на ёлке: начало</title>
+    <guid isPermaLink="false">lebed-na-elke-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:07:00 +0500</pubDate>
+    <link>https://promenadego.com/s/lebed-na-elke?src=podcast</link>
+    <description>Зима 1942-го. Киностудии в эвакуации в Алма-Ате, ёлочных игрушек нет, и для детей их делают сами режиссёры. А Эйзенштейн выходит к детям умирающим лебедем. Начало истории для дороги Алматы → Каскелен → Узынагаш → Жамбыл, полная версия идёт 52 минуты.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/lebed-na-elke?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/lebed-na-elke-nachalo.mp3" length="9051452" type="audio/mpeg"/>
+    <itunes:duration>565</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/lebed-na-elke.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Новый год адмирала: начало</title>
+    <guid isPermaLink="false">kolchak-novyy-god-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:06:00 +0500</pubDate>
+    <link>https://promenadego.com/s/kolchak-novyy-god?src=podcast</link>
+    <description>Зима 1920 года. Поезд адмирала Колчака стоит на сибирской станции, и Новый год ему придётся встречать дважды. Начало истории для дороги Иркутск → Листвянка, полная версия идёт 54 минуты.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/kolchak-novyy-god?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/kolchak-novyy-god-nachalo.mp3" length="6441305" type="audio/mpeg"/>
+    <itunes:duration>402</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/kolchak-novyy-god.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Стеклянный звон: начало</title>
+    <guid isPermaLink="false">klin-igrushki-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:05:00 +0500</pubDate>
+    <link>https://promenadego.com/s/klin-igrushki?src=podcast</link>
+    <description>Под Клином Чайковский пишет «Щелкунчика» и прячет от соперников посылку из Парижа, а в клинских мастерских выдувают ёлочные шары. Начало истории для дороги Москва → Клин, полная версия идёт 57 минут.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/klin-igrushki?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/klin-igrushki-nachalo.mp3" length="5580721" type="audio/mpeg"/>
+    <itunes:duration>348</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/klin-igrushki.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Новый год в эвакуации: начало</title>
+    <guid isPermaLink="false">evakuatsiya-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:04:00 +0500</pubDate>
+    <link>https://promenadego.com/s/evakuatsiya?src=podcast</link>
+    <description>Зимой сорок первого на Урал привезли Эрмитаж. Что лежало в ящике, который несли мальчишки, станет ясно в самом конце. Начало истории для дороги Екатеринбург → Челябинск, полная версия идёт 64 минуты.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/evakuatsiya?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/evakuatsiya-nachalo.mp3" length="6023351" type="audio/mpeg"/>
+    <itunes:duration>376</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/evakuatsiya.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Ёлку отменили: начало</title>
+    <guid isPermaLink="false">elku-otmenili-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:03:00 +0500</pubDate>
+    <link>https://promenadego.com/s/elku-otmenili?src=podcast</link>
+    <description>Шесть зим ёлку в Москве ставили тайком, за чёрной бумагой, а потом её вернули одним письмом в газете. Начало истории для дороги Москва → Видное → Домодедово → Ступино → Кашира (М-4), полная версия идёт 56 минут.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/elku-otmenili?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/elku-otmenili-nachalo.mp3" length="8149912" type="audio/mpeg"/>
+    <itunes:duration>509</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/elku-otmenili.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Ёлка в блокаду: начало</title>
+    <guid isPermaLink="false">elka-blokada-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:02:00 +0500</pubDate>
+    <link>https://promenadego.com/s/elka-blokada?src=podcast</link>
+    <description>Зима 1941 года. В голодном Ленинграде детям устраивают новогодние ёлки, а мандарины к ним везут через замёрзшую Ладогу под обстрелом. Начало истории для дороги Петербург → Всеволожск → Осиновец → Кокорево (Дорога жизни), полная версия идёт 58 минут.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/elka-blokada?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/elka-blokada-nachalo.mp3" length="7356209" type="audio/mpeg"/>
+    <itunes:duration>459</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/elka-blokada.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Экибастуз, 1950: начало</title>
+    <guid isPermaLink="false">ekibastuz-nachalo</guid>
+    <pubDate>Fri, 25 Dec 2026 20:01:00 +0500</pubDate>
+    <link>https://promenadego.com/s/ekibastuz?src=podcast</link>
+    <description>1950 год. Посреди казахской степи заключённые строят город, и один из них запоминает свой лагерный день до минуты. Начало истории для дороги Астана → Павлодар, полная версия идёт 42 минуты.
+
+Голос рассказчика синтезирован.
+Полная версия: https://promenadego.com/s/ekibastuz?src=podcast</description>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/ekibastuz-nachalo.mp3" length="5730768" type="audio/mpeg"/>
+    <itunes:duration>358</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/ekibastuz.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Безымянный: начало</title>
     <guid isPermaLink="false">bezymyanny-nachalo</guid>
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0500</pubDate>
     <link>https://promenadego.com/s/bezymyanny?src=podcast</link>
-    <description>Крепость Корела в Приозерске, зима 1775 года. Сюда привезли пятерых: двух женщин и троих детей. Им запретили называть свою фамилию, а фамилия была Пугачёвы. Начало истории для дороги Петербург — Приозерск, полная версия идёт 24 минуты.
+    <description>1775 год. Жену и детей Пугачёва без суда и вины везут в крепость на краю империи. Им запрещено называть свою фамилию. Начало истории для дороги Петербург ↔ Приозерск, полная версия идёт 26 минут.
 
 Голос рассказчика синтезирован.
 Полная версия: https://promenadego.com/s/bezymyanny?src=podcast</description>
-    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/bezymyanny-nachalo-v2.mp3" length="5041340" type="audio/mpeg"/>
-    <itunes:duration>314</itunes:duration>
+    <enclosure url="https://promenadgo.github.io/promenadego-podcast/audio/bezymyanny-nachalo-v3.mp3" length="6213919" type="audio/mpeg"/>
+    <itunes:duration>388</itunes:duration>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://promenadgo.github.io/promenadego-podcast/covers/bezymyanny.jpg"/>
     <itunes:explicit>false</itunes:explicit>
